@@ -1,0 +1,12 @@
+# robots.txt for TOON Converter
+# https://toonconverter.web.app
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://toonconverter.web.app/sitemap.xml
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
