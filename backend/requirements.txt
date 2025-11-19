@@ -1,0 +1,9 @@
+anyio==4.11.0
+black==25.9.0
+fastapi==0.110.1
+python-dotenv==1.2.1
+pydantic==2.12.4
+PyYAML==6.0.3
+requests==2.32.5
+starlette==0.37.2
+uvicorn[standard]==0.25.0
